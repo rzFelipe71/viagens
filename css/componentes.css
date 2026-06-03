@@ -1,0 +1,40 @@
+/* TITULOS */
+
+h1{
+    text-align: center;
+    font-size: 3rem;
+    color: #16324f;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* TEXTOS */
+
+div h2{
+    background: white;
+    padding: 25px;
+
+    max-width: 1000px;
+
+    margin: 20px auto;
+
+    border-radius: 15px;
+
+    font-size: 1.2rem;
+
+    line-height: 1.8;
+
+    text-align: justify;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* AREA DOS BOTÕES */
+
+div:last-child{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
